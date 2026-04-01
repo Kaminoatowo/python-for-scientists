@@ -1,0 +1,101 @@
+id,name,age,city,salary,department,join_date,email
+1,John Doe,28,New York,55000,Engineering,2023-01-15,john.doe@email.com
+2,Jane Smith,35,Los Angeles,72000,Marketing,2022-06-20,jane.smith@email.com
+3,Bob Johnson,42,Chicago,89000,Finance,2021-03-10,bob.johnson@email.com
+4,Alice Brown,,Phoenix,,2020-11-05,alice.brown@email.com
+5,Charlie Wilson,31,Houston,48000,Marketing,2023-08-12,charlie.wilson@email.com
+6,Diana Martinez,29,Philadelphia,61000,Engineering,2022-02-28,diana.martinez@email.com
+7,Edward Lee,,San Francisco,95000,Sales,2021-09-15,edward.lee@email.com
+8,Fiona Garcia,37,San Diego,78000,Finance,2020-07-22,fiona.garcia@email.com
+9,George Taylor,45,Dallas,105000,Engineering,2019-12-01,george.taylor@email.com
+10,Helen Anderson,33,Miami,56000,Marketing,2022-04-18,helen.anderson@email.com
+11,Ivan Thompson,41,Austin,92000,Sales,2021-01-30,ivan.thompson@email.com
+12,Julia White,27,Seattle,44000,Engineering,2023-05-10,julia.white@email.com
+13,Kevin Harris,38,Denver,82000,Finance,2020-10-25,kevin.harris@email.com
+14,Laura Clark,34,Boston,67000,Marketing,2022-08-05,laura.clark@email.com
+15,Michael Lewis,29,Portland,52000,Engineering,2023-02-14,michael.lewis@email.com
+16,Nancy Walker,36,Atlanta,73000,Sales,2021-07-19,nancy.walker@email.com
+17,Oscar Hall,44,Detroit,98000,Finance,2020-01-08,oscar.hall@email.com
+18,Patricia Young,32,Minneapolis,58000,Marketing,2022-11-22,patricia.young@email.com
+19,Quinn King,40,Tucson,87000,Engineering,2021-04-12,quinn.king@email.com
+20,Rachel Wright,28,Charlotte,49000,Finance,2023-06-30,rachel.wright@email.com
+21,John Doe,28,New York,55000,Engineering,2023-01-15,john.doe@email.com
+22,Sam Scott,35,Oakland,71000,Marketing,2022-09-03,sam.scott@email.com
+23,Tina Adams,31,Omaha,51000,Sales,2023-01-25,tina.adams@email.com
+24,Uma Nelson,38,Las Vegas,76000,Engineering,2021-08-14,uma.nelson@email.com
+25,Victor Hill,43,Kansas City,94000,Finance,2020-05-20,victor hill@email.com
+26,Wendy Carter,30,Colorado Springs,54000,Marketing,2022-12-10,wendy.carter@email.com
+27,Xavier Mitchell,37,Memphis,80000,Sales,2021-03-28,xavier.mitchell@email.com
+28,Yolanda Perez,34,Nashville,65000,Engineering,2022-07-16,yolanda.perez@email.com
+29,Zack Roberts,41,Tampa,91000,Finance,2020-11-08,zack.roberts@email.com
+30,Amy Turner,29,St. Louis,50000,Marketing,2023-04-05,amy.turner@email.com
+31,Brad Phillips,36,Indianapolis,70000,Engineering,2021-10-22,brad.phillips@email.com
+32,Cathy Campbell,33,Baltimore,62000,Sales,2022-05-18,cathy.campbell@email.com
+33,Dan Parker,45,Milwaukee,102000,Finance,2019-08-30,dan.parker@email.com
+34,Emma Evans,28,Sacramento,47000,Marketing,2023-07-12,emma.evans@email.com
+35,Frank Torres,40,San Antonio,88000,Engineering,2021-02-08,frank.torres@email.com
+36,Grace Nguyen,35,Portland,69000,Sales,2022-10-01,grace.nguyen@email.com
+37,Henry Edwards,38,Columbus,81000,Finance,2020-09-17,henry.edwards@email.com
+38,Iris Collins,32,Fort Worth,59000,Marketing,2022-06-25,iris.collins@email.com
+39,Jack Stewart,44,Charlotte,97000,Engineering,2020-03-14,jack.stewart@email.com
+40,Kate Sanchez,30,El Paso,53000,Finance,2023-01-19,kate.sanchez@email.com
+41,Luis Morris,37,Detroit,77000,Marketing,2021-11-05,luis.morris@email.com
+42,Monica Rogers,34,Kansas City,66000,Sales,2022-04-22,monica.rogers@email.com
+43,Nick Reed,42,Tucson,93000,Engineering,2020-07-09,nick.reed@email.com
+44,Olivia Cook,28,Seattle,48000,Finance,2023-08-28,olivia.cook@email.com
+45,Paul Morgan,39,Mesa,85000,Marketing,2021-05-15,paul.morgan@email.com
+46,Quinn King,40,Tucson,87000,Engineering,2021-04-12,quinn.king@email.com
+47,Rita Bell,31,Memphis,54000,Sales,2022-12-03,rita.bell@email.com
+48,Steve Murphy,36,Atlanta,72000,Finance,2021-09-26,steve.murphy@email.com
+49,Tanya Bailey,33,Colorado Springs,61000,Marketing,2022-08-19,tanya.bailey@email.com
+50,Umar Rivera,44,Oakland,99000,Engineering,2020-02-11,umar.rivera@email.com
+51,Val Cooper,29,Omaha,51000,Sales,2023-03-07,val.cooper@email.com
+52,Will Richardson,38,Las Vegas,79000,Finance,2021-06-30,will.richardson@email.com
+53,Xena Cox,35,Houston,68000,Marketing,2022-11-12,xena.cox@email.com
+54,Yuri Howard,41,Tampa,90000,Engineering,2020-12-22,yuri.howard@email.com
+55,Zoe Ward,27,Indianapolis,46000,Finance,2023-09-05,zoe.ward@email.com
+56,Adam Torres,34,Baltimore,65000,Sales,2022-02-18,adam.torres@email.com
+57,Bella Peterson,36,Detroit,71000,Marketing,2021-07-08,bella.peterson@email.com
+58,Carl Gray,40,Milwaukee,88000,Engineering,2020-10-14,carl.gray@email.com
+59,Dora Ramirez,32,Sacramento,58000,Finance,2022-09-25,dora.ramirez@email.com
+60,Eli James,45,San Antonio,101000,Marketing,2019-11-20,eli.james@email.com
+61,Faye Johnson,28,Portland,49000,Sales,2023-04-30,faye.johnson@email.com
+62,Gary Watson,37,Columbus,76000,Finance,2021-12-08,gar y watson@email.com
+63,Hannah Brooks,33,Fort Worth,62000,Marketing,2022-06-11,hannah.brooks@email.com
+64,Ian Kelly,41,Tucson,92000,Engineering,2020-08-02,ian.kelly@email.com
+65,Jade Sanders,30,Charlotte,53000,Sales,2023-01-08,jade.sanders@email.com
+66,Kyle Price,38,Mesa,78000,Finance,2021-04-28,kyle.price@email.com
+67,Lily Bennett,35,Nashville,67000,Marketing,2022-10-15,lily.bennett@email.com
+68,Mark Wood,44,El Paso,96000,Engineering,2020-05-25,mark.wood@email.com
+69,Nadia Barnes,28,St. Louis,47000,Finance,2023-07-22,nadia.barnes@email.com
+70,Owen Ross,36,Indianapolis,70000,Marketing,2021-08-05,owen.ross@email.com
+71,Pamela Henderson,33,Baltimore,63000,Sales,2022-07-19,pamela.henderson@email.com
+72,Quincy Coleman,42,Milwaukee,94000,Engineering,2020-01-28,quincy.cooleman@email.com
+73,Ruby Jenkins,29,Sacramento,52000,Finance,2023-02-12,ruby.jenkins@email.com
+74,Steve Perry,37,San Antonio,81000,Marketing,2021-11-30,steve.perry@email.com
+75,Tara Powell,34,Portland,66000,Sales,2022-05-08,tara.powell@email.com
+76,Uriah Long,45,Columbus,98000,Finance,2019-09-15,uriah.long@email.com
+77,Vicky Patterson,31,Fort Worth,55000,Marketing,2022-12-28,vicky.patterson@email.com
+78,Wade Hughes,38,Tucson,82000,Engineering,2021-03-18,wade.hughes@email.com
+79,Ximena Flores,30,Charlotte,54000,Sales,2023-05-20,ximena.flores@email.com
+80,Yale Washington,41,El Paso,89000,Finance,2020-06-07,yale.washington@email.com
+81,Zara Butler,27,St. Louis,45000,Marketing,2023-08-15,zara.butler@email.com
+82,Andy Simmons,36,Baltimore,73000,Sales,2021-10-10,and y.simmons@email.com
+83,Barbara Foster,33,Milwaukee,61000,Engineering,2022-04-25,barbara.foster@email.com
+84,Craig Gonzales,44,Sacramento,97000,Finance,2020-02-20,craig.gonzales@email.com
+85,Diana Bryant,28,San Antonio,49000,Marketing,2023-06-08,diana.bryant@email.com
+86,Ethan Alexander,37,Portland,80000,Sales,2021-12-01,ethan.alexander@email.com
+87,Faith Russell,35,Mesa,68000,Engineering,2022-09-08,faith.russell@email.com
+88,Greg Griffin,42,Columbus,93000,Finance,2020-07-14,greg.griffin@email.com
+89,Hope Diaz,31,Fort Worth,56000,Marketing,2022-11-25,hope.diaz@email.com
+90,Ivan Reyes,40,Tucson,88000,Engineering,2021-01-17,ivan.reyes@email.com
+91,Jenny Myers,29,Charlotte,52000,Sales,2023-03-30,jenny.myers@email.com
+92,Kurt Ford,38,El Paso,79000,Finance,2021-05-22,kurt.ford@email.com
+93,Lisa Price,35,Nashville,67000,Marketing,2022-08-12,lisa.price@email.com
+94,Mike Chapman,44,St. Louis,96000,Engineering,2020-04-05,mike.chapman@email.com
+95,Nina Wallace,28,Baltimore,48000,Finance,2023-07-01,nina.wallace@email.com
+96,Omar Webb,36,Milwaukee,72000,Marketing,2021-09-18,omar.webb@email.com
+97,Penny Olson,33,Sacramento,62000,Sales,2022-06-29,penny.olson@email.com
+98,Quentin Conway,45,San Antonio,100000,Finance,2019-12-10,quentin.conway@email.com
+99,Ruth Stone,27,Portland,,Marketing,2023-09-18,ruth.stone@email.com
+100,Samuel Harper,39,Columbus,85000,Engineering,2021-02-25,samuel.harper@email.com

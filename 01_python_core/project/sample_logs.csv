@@ -1,0 +1,51 @@
+timestamp,level,message,service
+2024-01-15T08:23:15Z,INFO,Server started successfully,api-gateway
+2024-01-15T08:24:32Z,INFO,Health check passed,api-gateway
+2024-01-15T09:05:18Z,WARNING,High memory usage detected (85%),database
+2024-01-15T09:12:45Z,INFO,New user registered,auth-service
+2024-01-15T09:30:22Z,ERROR,Connection timeout to external API,api-gateway
+2024-01-15T09:30:25Z,ERROR,Retry failed for external API call,api-gateway
+2024-01-15T10:15:00Z,INFO,Cache refreshed,cache-service
+2024-01-15T10:45:33Z,WARNING,Slow query detected (2.3s),database
+2024-01-15T11:20:11Z,INFO,Payment processed successfully,payment-service
+2024-01-15T11:22:45Z,WARNING,Rate limit approaching (90%),api-gateway
+2024-01-15T12:00:00Z,INFO,Scheduled job completed,scheduler
+2024-01-15T12:30:15Z,INFO,Backup completed successfully,backup-service
+2024-01-15T13:10:22Z,WARNING,Disk space low (15% left),storage
+2024-01-15T13:45:00Z,ERROR,Database connection lost,database
+2024-01-15T13:45:05Z,ERROR,Database reconnection failed,database
+2024-01-15T14:00:12Z,INFO,Request processed,api-gateway
+2024-01-15T14:00:15Z,INFO,Request processed,api-gateway
+2024-01-15T14:00:18Z,INFO,Request processed,api-gateway
+2024-01-15T14:01:22Z,INFO,Request processed,api-gateway
+2024-01-15T14:01:25Z,INFO,Request processed,api-gateway
+2024-01-15T14:02:30Z,WARNING,Response time > 5s,api-gateway
+2024-01-15T14:02:35Z,WARNING,Response time > 5s,api-gateway
+2024-01-15T14:03:00Z,INFO,Request processed,api-gateway
+2024-01-15T14:03:05Z,INFO,Request processed,api-gateway
+2024-01-15T14:03:10Z,INFO,Request processed,api-gateway
+2024-01-15T14:04:15Z,WARNING,High CPU usage (92%),api-gateway
+2024-01-15T14:05:00Z,INFO,Request processed,api-gateway
+2024-01-15T14:05:05Z,INFO,Request processed,api-gateway
+2024-01-15T15:10:30Z,ERROR,Authentication failed for user,auth-service
+2024-01-15T15:10:35Z,ERROR,Authentication failed for user,auth-service
+2024-01-15T15:11:00Z,ERROR,Authentication failed for user,auth-service
+2024-01-15T15:30:00Z,INFO,Email sent successfully,notification-service
+2024-01-15T16:00:00Z,INFO,Daily report generated,reporting
+2024-01-15T16:30:22Z,WARNING,Connection pool near capacity,database
+2024-01-15T17:00:00Z,INFO,Maintenance window started,system
+2024-01-15T17:15:00Z,INFO,Log rotation completed,logging
+2024-01-15T17:30:00Z,WARNING,SSL certificate expires in 7 days,security
+2024-01-15T18:00:00Z,INFO,Maintenance window completed,system
+2024-01-15T18:30:45Z,INFO,New session started,auth-service
+2024-01-15T19:00:00Z,INFO,Job queued,scheduler
+2024-01-15T19:15:30Z,ERROR,File upload failed - size limit,storage
+2024-01-15T19:16:00Z,WARNING,Invalid request format,api-gateway
+2024-01-15T20:00:00Z,INFO,Daily cleanup completed,system
+2024-01-15T20:30:00Z,INFO,Metrics exported,monitoring
+2024-01-15T21:00:00Z,INFO,Health check passed,api-gateway
+2024-01-15T21:30:00Z,WARNING,Deprecated API endpoint called,api-gateway
+2024-01-15T22:00:00Z,INFO,Server stopped,api-gateway
+2024-01-15T22:30:00Z,INFO,Log collection completed,logging
+2024-01-15T23:00:00Z,INFO,Daily summary sent,notification-service
+2024-01-15T23:30:00Z,INFO,All services operational,monitoring
